@@ -1,6 +1,6 @@
 # SSE-based Server and Client for [MCP](https://modelcontextprotocol.io/introduction)
 
-[![smithery badge](https://smithery.ai/badge/@sidharthrajaram/mcp-sse)](https://smithery.ai/server/@sidharthrajaram/mcp-sse)
+[![Listed on Skillselion](https://skillselion.com/badge/mcp/tool/io.github.sidharthrajaram/mcp-sse.svg)](https://skillselion.com/mcp/tool/io.github.sidharthrajaram/mcp-sse)
 
 This demonstrates a working pattern for SSE-based MCP servers and standalone MCP clients that use tools from them. Based on an original discussion [here](https://github.com/modelcontextprotocol/python-sdk/issues/145).
 
